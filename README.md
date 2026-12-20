@@ -3,7 +3,7 @@
 个人阅读用的公众号文章 Markdown 存档，自动从本地 Obsidian 同步。
 只收文章正文（Markdown），不含图片、脚本和个人分析笔记。
 
-共 **2492** 篇，覆盖 **19** 个公众号。
+共 **2499** 篇，覆盖 **19** 个公众号。
 
 ## RSS 订阅
 
@@ -13,19 +13,19 @@
 
 | 公众号 | 篇数 | 最新文章 | RSS |
 |---|---:|---|---|
-| 猫笔刀 | 1095 | 2026-12-19 | [feed](feeds/maobidao.xml) |
+| 猫笔刀 | 1096 | 2026-12-20 | [feed](feeds/maobidao.xml) |
 | 蒋融融 | 526 | 2026-12-18 | [feed](feeds/acct-91d2effc.xml) |
 | 厚海原版英语 | 321 | 2026-12-17 | [feed](feeds/houhai.xml) |
-| 白鲸出海 | 234 | 2026-12-18 | [feed](feeds/baijing.xml) |
+| 白鲸出海 | 235 | 2026-12-20 | [feed](feeds/baijing.xml) |
 | 哥飞 | 74 | 2026-12-18 | [feed](feeds/gefei.xml) |
 | 王延明 | 65 | 2026-12-18 | [feed](feeds/acct-1e7a5439.xml) |
 | 腾讯WorkBuddy | 45 | 2026-12-18 | [feed](feeds/workbuddy.xml) |
 | 思的教育 | 33 | 2026-11-28 | [feed](feeds/sijiaoyu.xml) |
-| 金融电子化 | 26 | 2026-12-18 | [feed](feeds/jinrongdianzihua.xml) |
+| 金融电子化 | 29 | 2026-12-20 | [feed](feeds/jinrongdianzihua.xml) |
 | 小智大海玩AI | 23 | 2026-11-16 | [feed](feeds/xiaozhi.xml) |
+| 王剑的角度 | 10 | 2026-12-20 | [feed](feeds/wangjian.xml) |
 | 一颗财丸 | 9 | 2026-12-17 | [feed](feeds/yikecaiwan.xml) |
 | Beta财富管理 | 8 | 2026-12-08 | [feed](feeds/beta.xml) |
-| 王剑的角度 | 8 | 2026-12-18 | [feed](feeds/wangjian.xml) |
 | 艾推运营观察 | 7 | 2026-12-10 | [feed](feeds/aitui.xml) |
 | 卡方科技 | 5 | 2026-12-05 | [feed](feeds/kafang.xml) |
 | 宽睿科技 | 5 | 2026-09-21 | [feed](feeds/kuanrui.xml) |
