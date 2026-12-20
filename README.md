@@ -5,27 +5,33 @@
 
 共 **2492** 篇，覆盖 **19** 个公众号。
 
-| 公众号 | 篇数 | 最新文章 |
-|---|---:|---|
-| 猫笔刀 | 1095 | 2026-12-19 |
-| 蒋融融 | 526 | 2026-12-18 |
-| 厚海原版英语 | 321 | 2026-12-17 |
-| 白鲸出海 | 234 | 2026-12-18 |
-| 哥飞 | 74 | 2026-12-18 |
-| 王延明 | 65 | 2026-12-18 |
-| 腾讯WorkBuddy | 45 | 2026-12-18 |
-| 思的教育 | 33 | 2026-11-28 |
-| 金融电子化 | 26 | 2026-12-18 |
-| 小智大海玩AI | 23 | 2026-11-16 |
-| 一颗财丸 | 9 | 2026-12-17 |
-| Beta财富管理 | 8 | 2026-12-08 |
-| 王剑的角度 | 8 | 2026-12-18 |
-| 艾推运营观察 | 7 | 2026-12-10 |
-| 卡方科技 | 5 | 2026-12-05 |
-| 宽睿科技 | 5 | 2026-09-21 |
-| 见微数据 | 5 | 2026-02-05 |
-| 蓝海豚教育Blue Dolphin | 2 | 2026-12-16 |
-| 黄小木 | 1 | 2026-11-10 |
+## RSS 订阅
+
+- 全部文章（最新 300 篇）：https://henrylovemiller.github.io/wechat-archive/feed.xml
+- 全部订阅源列表（导入阅读器）：https://henrylovemiller.github.io/wechat-archive/feeds.opml
+- 原始文件地址（Pages 不可用时）：https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feed.xml
+
+| 公众号 | 篇数 | 最新文章 | RSS |
+|---|---:|---|---|
+| 猫笔刀 | 1095 | 2026-12-19 | [feed](feeds/maobidao.xml) |
+| 蒋融融 | 526 | 2026-12-18 | [feed](feeds/acct-91d2effc.xml) |
+| 厚海原版英语 | 321 | 2026-12-17 | [feed](feeds/houhai.xml) |
+| 白鲸出海 | 234 | 2026-12-18 | [feed](feeds/baijing.xml) |
+| 哥飞 | 74 | 2026-12-18 | [feed](feeds/gefei.xml) |
+| 王延明 | 65 | 2026-12-18 | [feed](feeds/acct-1e7a5439.xml) |
+| 腾讯WorkBuddy | 45 | 2026-12-18 | [feed](feeds/workbuddy.xml) |
+| 思的教育 | 33 | 2026-11-28 | [feed](feeds/sijiaoyu.xml) |
+| 金融电子化 | 26 | 2026-12-18 | [feed](feeds/jinrongdianzihua.xml) |
+| 小智大海玩AI | 23 | 2026-11-16 | [feed](feeds/xiaozhi.xml) |
+| 一颗财丸 | 9 | 2026-12-17 | [feed](feeds/yikecaiwan.xml) |
+| Beta财富管理 | 8 | 2026-12-08 | [feed](feeds/beta.xml) |
+| 王剑的角度 | 8 | 2026-12-18 | [feed](feeds/wangjian.xml) |
+| 艾推运营观察 | 7 | 2026-12-10 | [feed](feeds/aitui.xml) |
+| 卡方科技 | 5 | 2026-12-05 | [feed](feeds/kafang.xml) |
+| 宽睿科技 | 5 | 2026-09-21 | [feed](feeds/kuanrui.xml) |
+| 见微数据 | 5 | 2026-02-05 | [feed](feeds/jianwei.xml) |
+| 蓝海豚教育Blue Dolphin | 2 | 2026-12-16 | [feed](feeds/bluedolphin.xml) |
+| 黄小木 | 1 | 2026-11-10 | [feed](feeds/huangxiaomu.xml) |
 
 ## 说明
 
