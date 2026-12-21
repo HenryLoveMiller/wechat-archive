@@ -6,7 +6,23 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/jinrongdianzihua.xml" rel="self" type="application/rss+xml"/>
     <description>金融电子化 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:37:00 +0800</lastBuildDate>
+    <item>
+      <title>商业银行抗量子密码迁移的实践：从场景试点到规模化敏捷迭代</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604832&amp;idx=2&amp;sn=34bff9e642660316f66fdb5730b07516</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604832&amp;idx=2&amp;sn=34bff9e642660316f66fdb5730b07516</guid>
+      <pubDate>Mon, 21 Dec 2026 17:37:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>商业银行抗量子密码迁移的实践：从场景试点到规模化敏捷迭代 文/中信银行金融科技部 陈伟 随着量子计算技术持续发展，抗量子密码标准、迁移指南和工程实践正在加快推进，金融行业也开始从算法研究逐步转向迁移准备。2026年以来，国内金融领域相关标准和研究成果陆续发布，为金融机构开展风险评估、技术储备和场景验证提供了进一步参考。抗量子密码迁移正在从前沿技术探索，逐步成为金融机构需要提前布局的一项基础性安全工作。 以业务场景为牵引，识别抗量子密码迁移需求 商业银行信息系统数量庞大，技术架构复杂，密码应用贯穿基础设施、平台支撑、业务应用以及跨机构交互等多个环节。不同系</description>
+    </item>
+    <item>
+      <title>以自主强底座 以工程促转型——大型银行IT架构全面转型实践</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604832&amp;idx=1&amp;sn=3eae1708e0c25de8991dcec6e86fdf27</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604832&amp;idx=1&amp;sn=3eae1708e0c25de8991dcec6e86fdf27</guid>
+      <pubDate>Mon, 21 Dec 2026 17:37:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>以自主强底座 以工程促转型——大型银行IT架构全面转型实践 文/中国银行软件中心 刁凤圣 为贯彻党中央坚持统筹发展和安全，加快实现高水平科技自立自强的战略部署，近年来，中国银行积极做好数字金融大文章，锚定“防风险、打基础、提能力”工作主线，以40个战略项目为关键抓手，高标准、高效率、高质量推进集团IT架构转型与公共能力建设及业务系统升级改造。 谋篇布局：推动战略蓝图转化为可落地项目群 中国银行IT架构转型覆盖总行数百套系统、境内分行及境外机构改造，存在系统规模庞大、关联关系复杂、技术栈多样、境内外监管及技术环境差异显著、系统切换风险高等多重挑战。转型不是</description>
+    </item>
     <item>
       <title>科技赋能县域农村普惠金融的痛点与破解路径——基于佳木斯市县域实践观察</title>
       <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604805&amp;idx=2&amp;sn=9c4ae41aa84a22b45df6634d82b783c5</link>

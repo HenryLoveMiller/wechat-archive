@@ -3,7 +3,7 @@
 个人阅读用的公众号文章 Markdown 存档，自动从本地 Obsidian 同步。
 只收文章正文（Markdown），不含图片、脚本和个人分析笔记。
 
-共 **2501** 篇，覆盖 **19** 个公众号。
+共 **2512** 篇，覆盖 **19** 个公众号。
 
 ## RSS 订阅
 
@@ -13,15 +13,15 @@
 
 | 公众号 | 篇数 | 最新文章 | RSS |
 |---|---:|---|---|
-| 猫笔刀 | 1096 | 2026-12-20 | [feed](feeds/maobidao.xml) |
-| 蒋融融 | 526 | 2026-12-18 | [feed](feeds/acct-91d2effc.xml) |
+| 猫笔刀 | 1097 | 2026-12-21 | [feed](feeds/maobidao.xml) |
+| 蒋融融 | 527 | 2026-12-21 | [feed](feeds/acct-91d2effc.xml) |
 | 厚海原版英语 | 321 | 2026-12-17 | [feed](feeds/houhai.xml) |
-| 白鲸出海 | 235 | 2026-12-20 | [feed](feeds/baijing.xml) |
-| 哥飞 | 74 | 2026-12-18 | [feed](feeds/gefei.xml) |
+| 白鲸出海 | 238 | 2026-12-21 | [feed](feeds/baijing.xml) |
+| 哥飞 | 76 | 2026-12-21 | [feed](feeds/gefei.xml) |
 | 王延明 | 66 | 2026-12-21 | [feed](feeds/acct-1e7a5439.xml) |
-| 腾讯WorkBuddy | 45 | 2026-12-18 | [feed](feeds/workbuddy.xml) |
+| 腾讯WorkBuddy | 47 | 2026-12-21 | [feed](feeds/workbuddy.xml) |
 | 思的教育 | 33 | 2026-11-28 | [feed](feeds/sijiaoyu.xml) |
-| 金融电子化 | 29 | 2026-12-20 | [feed](feeds/jinrongdianzihua.xml) |
+| 金融电子化 | 31 | 2026-12-21 | [feed](feeds/jinrongdianzihua.xml) |
 | 小智大海玩AI | 23 | 2026-11-16 | [feed](feeds/xiaozhi.xml) |
 | 一颗财丸 | 10 | 2026-12-20 | [feed](feeds/yikecaiwan.xml) |
 | 王剑的角度 | 10 | 2026-12-20 | [feed](feeds/wangjian.xml) |
