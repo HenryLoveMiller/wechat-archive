@@ -6,7 +6,23 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/jinrongdianzihua.xml" rel="self" type="application/rss+xml"/>
     <description>金融电子化 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:37:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:36:00 +0800</lastBuildDate>
+    <item>
+      <title>自主可控筑根基 数智赋能启新程</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604834&amp;idx=1&amp;sn=dc3a8592f7b21f4dd9280f8c6de240ac</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604834&amp;idx=1&amp;sn=dc3a8592f7b21f4dd9280f8c6de240ac</guid>
+      <pubDate>Tue, 22 Dec 2026 18:36:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>自主可控筑根基 数智赋能启新程 文 / 中国农业发展银行软件开发中心党委书记、总经理 赵国强 为深入贯彻中央金融工作会议精神，加快推进农发行数字化转型，农发行党委决定启动“涅槃”工程建设项目。项目基于人工智能和分布式云原生技术，打造企业级基础技术平台和智能支付平台，构建全新技术底座，推动核心业务系统革新换代，实现从传统技术架构向分布式、智能化的跨越式升级。该项目的成功上线，为农发行提升服务“三农”能力，打造“四个银行”品牌，支持国家粮食安全、农业农村现代化、城乡融合及生态文明建设提供关键支撑能力。同时，项目形成的架构转型、自主可控建设路径，对金融同业加快</description>
+    </item>
+    <item>
+      <title>大模型驱动金融科技研发模式变革</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604834&amp;idx=2&amp;sn=1b16ee73e2859e4843d1ccb0345ca4e5</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604834&amp;idx=2&amp;sn=1b16ee73e2859e4843d1ccb0345ca4e5</guid>
+      <pubDate>Tue, 22 Dec 2026 18:36:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>大模型驱动金融科技研发模式变革 文/中国光大银行科技研发中心 李红建 生成式人工智能正从人机辅助模式演进为智能体自主协作模式，重塑软件工程生产范式。金融科技具备强监管、高安全、高可信的行业特征，如何将大模型通用智能转化为可信、可控、可追溯的研发能力，是金融智能化转型的核心课题。本文以智能体执行及治理装具（Agent Harness）为核心，构建金融AI原生研发架构，依托智能体感知、规划、执行、记忆全链路能力，将大模型从单点提效工具升级为覆盖软件全生命周期的自主研发底座。结合金融合规风控要求，搭建“业务+技术+AI+合规”四维人才培育体系，形成技术赋能、模</description>
+    </item>
     <item>
       <title>商业银行抗量子密码迁移的实践：从场景试点到规模化敏捷迭代</title>
       <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604832&amp;idx=2&amp;sn=34bff9e642660316f66fdb5730b07516</link>

@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/maobidao.xml" rel="self" type="application/rss+xml"/>
     <description>猫笔刀 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:21:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:23:00 +0800</lastBuildDate>
+    <item>
+      <title>情况不妙</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzE5ODk2NjUwOA==&amp;mid=2247499238&amp;idx=1&amp;sn=353a4fcb60cce5ae5d26409b31fcbb64</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzE5ODk2NjUwOA==&amp;mid=2247499238&amp;idx=1&amp;sn=353a4fcb60cce5ae5d26409b31fcbb64</guid>
+      <pubDate>Tue, 22 Dec 2026 22:23:00 +0800</pubDate>
+      <category>猫笔刀</category>
+      <description>情况不妙 今天a股又遭遇了一次打击，8个宽基指数全绿，其中双创跌幅都在3%以上，市场中位数下跌1.43%，在这个多空博弈的关键分叉路口，a股似乎又又又又又要让人失望了。 先说说官军今天的动向，今天为了护盘比前几天买的都多，上证50、沪深300、科创50、中证500都能在分时线上看到清晰买入，加起来大概小200亿的样子。听起来不少，但只占a股全天成交额不到2%，这个级别的买单没有办法改变局势，最多只能在尾盘搞搞偷袭，让权重指数看起来好一点。 我最近几天一直在说大盘即将选择方向，并且重点关注科创50指数，因为它的节奏是最靠前的，比其它指数都要快一些。今天科创</description>
+    </item>
     <item>
       <title>黑客进入股市了</title>
       <link>https://mp.weixin.qq.com/s?__biz=MzE5ODk2NjUwOA==&amp;mid=2247499223&amp;idx=1&amp;sn=0eac85e7461c87bdff0d00c40762ba6a</link>
@@ -798,14 +806,6 @@
       <pubDate>Wed, 16 Sep 2026 22:33:00 +0800</pubDate>
       <category>猫笔刀</category>
       <description>赚的多就招人恨 刚看了一眼微信运动，我今天走了19564步，狗腿走断了，这肯定是我2026年单日最大运动量。华山太大了，哪怕上下都坐索道，但上面几个峰绕来绕去的巨远，这19564步不是平地散步，是上上下下的台阶，强度拉满。 下午上厕所的时候，发现自己的嘘嘘小幅来回晃，低头看才发现是自己的两条腿在哆嗦。 我采纳了昨晚读者们的建议，走的是西上北下经典路线，沿途爬了西峰、南峰、中峰，无奈放弃了东峰、北峰。我一直有尝试找25年前拍照的位置，问过ai说大概率在北峰上，但走到北峰门口的时候岳父的膝盖已经很不舒服，只好作罢下山。 一路上我给岳父岳母拍了很多照片，他两虽</description>
-    </item>
-    <item>
-      <title>坏消息真多</title>
-      <link>https://moomoocat.net/posts/260915/</link>
-      <guid isPermaLink="true">https://moomoocat.net/posts/260915/</guid>
-      <pubDate>Tue, 15 Sep 2026 22:33:00 +0800</pubDate>
-      <category>猫笔刀</category>
-      <description>坏消息真多 今天统计局更新了8月份70个大中城市的房价，我长期跟踪数据，不多说先上表格。 8月份环比超过100的城市进一步缩小，只剩3个（上海、深圳、扬州），最近半年来上涨城市的数量持续减少：13 → 12 → 10 → 9 → 5 → 3。 过去半年一线城市整体上涨1.8%，是最强势的板块，这里面拉数据的是上海和深圳，拖后腿的是广州和北京。不过即便是最能打的上海，同比去年8月也跌了0.8%，这已经是70个城市里最好的表现，其余大多数城市同比跌幅都在4-7%区间。 所以没有任何迹象表明中国房价已经止跌企稳，官方为了安抚舆情，用的措辞是跌幅收窄，就是跌速变</description>
     </item>
   </channel>
 </rss>
