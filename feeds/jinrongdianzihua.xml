@@ -6,7 +6,23 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/jinrongdianzihua.xml" rel="self" type="application/rss+xml"/>
     <description>金融电子化 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:36:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:55:00 +0800</lastBuildDate>
+    <item>
+      <title>用户声音驱动的需求与测试协同优化实践</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604909&amp;idx=2&amp;sn=d7527f0daa4f1cd7a8aff617256681be</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604909&amp;idx=2&amp;sn=d7527f0daa4f1cd7a8aff617256681be</guid>
+      <pubDate>Wed, 23 Dec 2026 16:55:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>用户声音驱动的需求与测试协同优化实践 文/中国邮政储蓄银行 王燕燕 黄莺 刘义 李凤凤 牟钦宇 近年来，银行业客户增长趋缓，竞争重心逐步由规模扩张转向存量客户的精细化经营，个性化、高质量的客户体验日益成为构建差异化竞争优势的关键。然而，传统依赖人工经验的产品优化模式已难以适应当前对用户体验与迭代效率的要求，存在反馈来源碎片化、决策支撑经验化、关键环节脱节化等突出问题。与此同时，人工智能技术加速从单点突破走向规模化落地，为破解上述困境、推动金融产品优化与体验升级提供了新的技术路径。如何将散落于客服对话、公开评论等多渠道的用户声音转化为产品优化依据，是当前亟</description>
+    </item>
+    <item>
+      <title>密码能力从“外挂”走向“内生”，国泰海通为金融核心系统商密改造破题</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604909&amp;idx=1&amp;sn=9530b296f14206136f159a2ab2edbcb2</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604909&amp;idx=1&amp;sn=9530b296f14206136f159a2ab2edbcb2</guid>
+      <pubDate>Wed, 23 Dec 2026 16:55:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>密码能力从“外挂”走向“内生”，国泰海通为金融核心系统商密改造破题 12月2日下午，2026金融科技大会“固本强基——筑牢数字金融安全底座”主题论坛在雄安举行。国泰海通证券首席信息官俞枫作《芯片安全内生技术在核心交易系统中的探索与实践》主题分享，阐述以芯片内生密码重构金融核心系统安全底座的路径。 国泰海通证券首席信息官 俞枫 “密码应用原来更多是合规要求，现在要转化为行业基础设施的组成部分。”俞枫表示，随着《中华人民共和国网络安全法》《中华人民共和国密码法》《中华人民共和国数据安全法》《中华人民共和国个人信息保护法》“四规合一”，叠加等保、关基、密评与金</description>
+    </item>
     <item>
       <title>自主可控筑根基 数智赋能启新程</title>
       <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604834&amp;idx=1&amp;sn=dc3a8592f7b21f4dd9280f8c6de240ac</link>

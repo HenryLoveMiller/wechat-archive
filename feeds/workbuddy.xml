@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/workbuddy.xml" rel="self" type="application/rss+xml"/>
     <description>腾讯WorkBuddy 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:31:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:32:00 +0800</lastBuildDate>
+    <item>
+      <title>腾讯工程师用 WorkBuddy 搭起“论文编辑部”，每天筛出 10 篇精读论文</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;mid=2247499857&amp;idx=1&amp;sn=49902445621da1069d5c63fa6ef21700</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;mid=2247499857&amp;idx=1&amp;sn=49902445621da1069d5c63fa6ef21700</guid>
+      <pubDate>Wed, 23 Dec 2026 15:32:00 +0800</pubDate>
+      <category>腾讯WorkBuddy</category>
+      <description>腾讯工程师用 WorkBuddy 搭起“论文编辑部”，每天筛出 10 篇精读论文 在专门收录全球最新论文的网站 arXiv 上，搜索、广告、推荐等相关领域每天新增的论文有一千篇以上。真正和研究方向密切相关的，往往只有个位数。 Charlie 是腾讯的一名算法工程师，日常工作围绕搜索、广告、推荐方向展开。为了不被每天涌来的论文淹没，他用 WorkBuddy 给自己搭建了一套“每日论文追踪系统”：每周二至周六的早上 9 点，WorkBuddy 会把筛好、写好的精选报告自动存进他的乐享知识库。Charlie 打开当天那一页，就能看到从上千篇新论文当中挑出来的 </description>
+    </item>
     <item>
       <title>想让内容创作更省心？快来试试 Buddy 应用！</title>
       <link>https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;mid=2247499819&amp;idx=1&amp;sn=f7b33f49f43ca2557674ab1e777a6dfe</link>
