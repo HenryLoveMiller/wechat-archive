@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/gefei.xml" rel="self" type="application/rss+xml"/>
     <description>哥飞 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:32:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:23:00 +0800</lastBuildDate>
+    <item>
+      <title>写榜单把自己排第一，AI只引用竞品：大罗拆解GEO实操做法</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&amp;mid=2650095642&amp;idx=1&amp;sn=da9f9488435db85baabc096a163f3e1f</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&amp;mid=2650095642&amp;idx=1&amp;sn=da9f9488435db85baabc096a163f3e1f</guid>
+      <pubDate>Thu, 24 Dec 2026 17:23:00 +0800</pubDate>
+      <category>哥飞</category>
+      <description>写榜单把自己排第一，AI只引用竞品：大罗拆解GEO实操做法 封面：大罗 Roger，第一句就给答案，大罗团队测试被 ChatGPT 引用比例提高 3.3 倍 大家好，我是哥飞。 想让 ChatGPT、Claude 和 Perplexity 推荐自家产品，别一上来就狂写文章或在官网铺自夸榜单。真正管用的 GEO 顺序分五步：先放行 AI 爬虫并让正文直接落在网页代码里，再问真实用户拿原话，接着按 AI 偏好改页面、重写榜单，最后用无痕窗口多问验证。 大罗 Roger 在一线服务客户时，见过太多反面案例：有人网站直接把 AI 爬虫挡在了门外，内容再扎实 AI</description>
+    </item>
     <item>
       <title>从月入万刀跌到归零又做回去：Sunday拆解找词、选词和看站</title>
       <link>https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&amp;mid=2650095629&amp;idx=1&amp;sn=29e0fcbd808701b21bf72e01b1393240</link>

@@ -6,7 +6,31 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/workbuddy.xml" rel="self" type="application/rss+xml"/>
     <description>腾讯WorkBuddy 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:32:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <item>
+      <title>AI 内容创作者用 WorkBuddy 给毛坯房设计装修图</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;mid=2247499922&amp;idx=1&amp;sn=0bca1f95eb0fb35f57ef0b84108cf28c</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;mid=2247499922&amp;idx=1&amp;sn=0bca1f95eb0fb35f57ef0b84108cf28c</guid>
+      <pubDate>Thu, 24 Dec 2026 20:00:00 +0800</pubDate>
+      <category>腾讯WorkBuddy</category>
+      <description>AI 内容创作者用 WorkBuddy 给毛坯房设计装修图 专做 AI 实测的自媒体团队带头人，平时会怎么用 WorkBuddy？这大概是不少 Buddy 都好奇过的问题。 JackCui 就是这样一位 AI 自媒体人。八九年前，他还在读研，学的是 AI 方向的图像处理。那时候 AI 还没有今天这么热，他一边读书，一边在网上写深度学习、机器学习的系列教程，是国内最早一批做 AI 内容的人。 后来，他全职做起了 AI 自媒体，带起了一支团队：新模型、新工具出来，他先替大家试一遍，再把过程写成教程、做成视频。这些年，他的教程和开源项目帮到了数以万计的读者，在</description>
+    </item>
+    <item>
+      <title>一句话打造你的专属思维导图 .xmind</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;mid=2247499921&amp;idx=1&amp;sn=bfc53bf4befcfaf3d7a467a154ff56c9</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;mid=2247499921&amp;idx=1&amp;sn=bfc53bf4befcfaf3d7a467a154ff56c9</guid>
+      <pubDate>Thu, 24 Dec 2026 17:58:00 +0800</pubDate>
+      <category>腾讯WorkBuddy</category>
+      <description>一句话打造你的专属思维导图 .xmind 一份长材料要理成思维导图，通常得自己一层层搭节点，想补一处，又接着在图里找半天。现在，WorkBuddy上线「脑图生成能力」，把材料贴进来，就能生成一张 .xmind 格式的思维导图。选中节点，也能让AI接着改。 01 从一段材料开始 说清结构，脑图在右侧产物区打开 在对话框里说“帮我把这段内容整理成脑图”，粘贴材料时顺带说明想要的结构。生成 .xmind 文件后，在右侧产物区就能看。 说清主题或粘贴材料，生成的 .xmind 在右侧产物区点开 注：生成的导图是 .xmind 文件；真实纪要、合同、笔记素材，用前</description>
+    </item>
+    <item>
+      <title>Hy4.1 flash 正式发布，WorkBuddy首发接入，限时免费！</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;mid=2247499903&amp;idx=1&amp;sn=955e5d53af4197c09fb94e7ec718728b</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;mid=2247499903&amp;idx=1&amp;sn=955e5d53af4197c09fb94e7ec718728b</guid>
+      <pubDate>Thu, 24 Dec 2026 14:18:00 +0800</pubDate>
+      <category>腾讯WorkBuddy</category>
+      <description>Hy4.1 flash 正式发布，WorkBuddy首发接入，限时免费！ 12 月 24 日，腾讯混元发布全新一代 flash 模型 Hy4.1 flash，WorkBuddy 已首发接入（限免至 2027 年 1 月 31 日）。 Hy4.1 flash 进一步扩大了后训练规模，在日常工作、前端、电脑操作（Computer Use）上较 Hy4 flash 进步显著，尤其适用于高频生产力任务。 智能与效率，达到更好的平衡 Hy4.1 flash 将 WorkBuddy Harness 引入强化学习训练，并持续扩充覆盖典型日常工作场景的训练数据，进一步提</description>
+    </item>
     <item>
       <title>腾讯工程师用 WorkBuddy 搭起“论文编辑部”，每天筛出 10 篇精读论文</title>
       <link>https://mp.weixin.qq.com/s?__biz=MzYzODgxODMzNQ==&amp;mid=2247499857&amp;idx=1&amp;sn=49902445621da1069d5c63fa6ef21700</link>

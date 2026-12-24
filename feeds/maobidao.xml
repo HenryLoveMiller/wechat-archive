@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/maobidao.xml" rel="self" type="application/rss+xml"/>
     <description>猫笔刀 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:24:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:20:00 +0800</lastBuildDate>
+    <item>
+      <title>少数派</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzE5ODk2NjUwOA==&amp;mid=2247499255&amp;idx=1&amp;sn=4893c9186fe0f04374a14fcbd8f951ac</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzE5ODk2NjUwOA==&amp;mid=2247499255&amp;idx=1&amp;sn=4893c9186fe0f04374a14fcbd8f951ac</guid>
+      <pubDate>Thu, 24 Dec 2026 22:20:00 +0800</pubDate>
+      <category>猫笔刀</category>
+      <description>少数派 今天a股突破之前的底线，全天成交11982亿，是2025年6月18日以来的最低值，也就是约18个月以来地量。成交量低迷说明市场分歧在进一步缩小，乐观解读是卖盘越来越少了，悲观解读是也没啥人买。 有人说地量见地价，马上就要反弹了，这事倒也未必，更准确的说法是历史上的有效底部通常都在低量区，但低量区不一定马上就能涨，按照数学逻辑上这叫必要但不充分条件。 今天的行情表现还凑合，8个宽基指数2绿6红，个股中位数小涨0.14%，算是略略缓了口气，但在k线图形上依然是下降趋势，没有摆脱危险。 官军今天惯例打卡上班，买的不算多，沪深300etf（510300）</description>
+    </item>
     <item>
       <title>大哥的信誉</title>
       <link>https://mp.weixin.qq.com/s?__biz=MzE5ODk2NjUwOA==&amp;mid=2247499247&amp;idx=1&amp;sn=bb210eabe263f474394461605cb48db8</link>
@@ -798,14 +806,6 @@
       <pubDate>Fri, 18 Sep 2026 22:33:00 +0800</pubDate>
       <category>猫笔刀</category>
       <description>输不起的游戏 今天是九一八，巧的是亚运会男篮半决赛正好是中日这对冤家。这次日本队来的是二队，最厉害的4个主力（八村塁、渡边雄太、河村勇辉、归化中锋霍金森）全部缺席。中国队这边少了赵继伟和杨翰森，其余都是主力阵容。 结果一上来就被打穿了，第三节最多的时候落后35分，比赛很早就进入垃圾时间，最后相差19分被淘汰。 可能有人姚明、易建联之后就不怎么看球了，现在中国男篮早已不是亚洲霸主，澳大利亚第1档，日本1.5档，中国和伊朗、韩国、菲律宾、黎巴嫩在第2档里有输有赢。处境比男足好点但好的有限。 有一个现象很奇怪，计划体育的年代中国足球勉强算亚洲一流（3-8名），</description>
-    </item>
-    <item>
-      <title>忍着，年内还有一次</title>
-      <link>https://moomoocat.net/posts/260917/</link>
-      <guid isPermaLink="true">https://moomoocat.net/posts/260917/</guid>
-      <pubDate>Thu, 17 Sep 2026 22:33:00 +0800</pubDate>
-      <category>猫笔刀</category>
-      <description>忍着，年内还有一次 旅行结束，岳父岳母回苏州，我回北京了。 昨晚美联储果然还是加息了，利率区间来到了3.75-4%。这个结果并不意外，因为资本市场前戏已经做足，预期都消化的差不多了。大家其实更关注的还是美联储之后的表态，接下来的操作才是市场博弈的焦点。 从最新放出的利率点阵图来看，18名委员里有12人投票认为2026年底的利率区间是4-4.25%区间，这意味着年底之前大概率还会有一次0.25%的加息，有可能是10月，也有可能是12月，具体要看通胀数据。 至于2027年，有一半的委员认为利率会到4.5%（再加0.25%），一半的委员认为维持不变或者降息。至</description>
     </item>
   </channel>
 </rss>

@@ -18,8 +18,8 @@
     <outline text="Beta财富管理" title="Beta财富管理" type="rss" xmlUrl="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/beta.xml"/>
     <outline text="蓝海豚教育Blue Dolphin" title="蓝海豚教育Blue Dolphin" type="rss" xmlUrl="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/bluedolphin.xml"/>
     <outline text="艾推运营观察" title="艾推运营观察" type="rss" xmlUrl="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/aitui.xml"/>
-    <outline text="卡方科技" title="卡方科技" type="rss" xmlUrl="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/kafang.xml"/>
     <outline text="宽睿科技" title="宽睿科技" type="rss" xmlUrl="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/kuanrui.xml"/>
+    <outline text="卡方科技" title="卡方科技" type="rss" xmlUrl="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/kafang.xml"/>
     <outline text="见微数据" title="见微数据" type="rss" xmlUrl="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/jianwei.xml"/>
     <outline text="黄小木" title="黄小木" type="rss" xmlUrl="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/huangxiaomu.xml"/>
   </body>
