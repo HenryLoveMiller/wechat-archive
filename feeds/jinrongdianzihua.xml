@@ -6,7 +6,23 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/jinrongdianzihua.xml" rel="self" type="application/rss+xml"/>
     <description>金融电子化 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:55:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:00:00 +0800</lastBuildDate>
+    <item>
+      <title>基于全栈IPv6+的云数据中心建设实践</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604918&amp;idx=2&amp;sn=e628cc0fc255a198268a98a91b4ded58</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604918&amp;idx=2&amp;sn=e628cc0fc255a198268a98a91b4ded58</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>基于全栈IPv6+的云数据中心建设实践 文 / 国家开发银行西安数据中心建设项目组 中央金融工作会议提出做好科技金融、绿色金融、普惠金融、养老金融、数字金融“五篇大文章”。金融数据中心作为承载业务运行与数据存储的核心底座，其自主可控水平、业务连续保障能力与网络技术先进性，直接关系金融机构服务实体经济的质量。 2022年，国家开发银行（以下简称开发银行）启动西安数据中心IT基础架构规划，并将其纳入数字金融建设三年行动方案重点任务。西安数据中心建设：管理上具备统一管理与协同支撑能力；架构上具备高可靠性，采用云及分布式技术保障业务连续；资源上支持集团化共享，提</description>
+    </item>
+    <item>
+      <title>合规筑基 内生破局——金融商用密码改造的密码模块选型观察</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604918&amp;idx=1&amp;sn=23d20c60e37e6b6cbaaa4a18379bf211</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604918&amp;idx=1&amp;sn=23d20c60e37e6b6cbaaa4a18379bf211</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>合规筑基 内生破局——金融商用密码改造的密码模块选型观察 文/本刊记者 姚亮宇 杨昆桦 近年来，商用密码在金融行业的角色正在变化，从一项需要专门立项的合规任务，成为系统上线运行的前置条件。《中华人民共和国密码法》《商用密码管理条例》《关键信息基础设施商用密码使用管理规定》等法律法规渐次划出清晰基线。 改造重心也随之移动。过去几年，金融机构的商用密码改造大多集中在网络侧，改的是“门”；当数据分类分级把大量个人敏感性信息纳入保护范围，核心交易、账务、清算这些系统内部的“库”，成了新的战场。在监管一侧，商用密码应用安全性评估工作持续深化，合规要求正由“是否使用</description>
+    </item>
     <item>
       <title>用户声音驱动的需求与测试协同优化实践</title>
       <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604909&amp;idx=2&amp;sn=d7527f0daa4f1cd7a8aff617256681be</link>

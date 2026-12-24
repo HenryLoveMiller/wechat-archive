@@ -3,7 +3,7 @@
 个人阅读用的公众号文章 Markdown 存档，自动从本地 Obsidian 同步。
 只收文章正文（Markdown），不含图片、脚本和个人分析笔记。
 
-共 **2548** 篇，覆盖 **19** 个公众号。
+共 **2550** 篇，覆盖 **19** 个公众号。
 
 ## RSS 订阅
 
@@ -20,7 +20,7 @@
 | 哥飞 | 79 | 2026-12-24 | [feed](feeds/gefei.xml) |
 | 王延明 | 68 | 2026-12-23 | [feed](feeds/acct-1e7a5439.xml) |
 | 腾讯WorkBuddy | 52 | 2026-12-24 | [feed](feeds/workbuddy.xml) |
-| 金融电子化 | 35 | 2026-12-23 | [feed](feeds/jinrongdianzihua.xml) |
+| 金融电子化 | 37 | 2026-12-24 | [feed](feeds/jinrongdianzihua.xml) |
 | 思的教育 | 33 | 2026-11-28 | [feed](feeds/sijiaoyu.xml) |
 | 小智大海玩AI | 23 | 2026-11-16 | [feed](feeds/xiaozhi.xml) |
 | 王剑的角度 | 11 | 2026-12-22 | [feed](feeds/wangjian.xml) |
