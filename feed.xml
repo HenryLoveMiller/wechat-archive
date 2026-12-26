@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>从本地 Obsidian 同步的公众号文章存档，最新 300 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 22:29:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0800</lastBuildDate>
+    <item>
+      <title>一边焦虑，一边成长</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzAxMTY3ODQxNg==&amp;mid=2651601651&amp;idx=1&amp;sn=4e16c3099a77a535d79e9f541b9c00be</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzAxMTY3ODQxNg==&amp;mid=2651601651&amp;idx=1&amp;sn=4e16c3099a77a535d79e9f541b9c00be</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0800</pubDate>
+      <category>王延明</category>
+      <description>一边焦虑，一边成长 想让孩子变好点儿，然后发现控制不了孩子，他没有按照我们的意愿走，所以焦虑。 孩子成绩不好，担心上不去，焦虑。成绩好，担心掉下来，也焦虑。使劲管孩子，怕伤害孩子。不管，又怕耽误孩子。报了一堆课外班，担心孩子不想上。不报课外班，又怕错失很多学习的机会。 内耗，往往是反复纠结已经发生的事情。焦虑，担心的是还没发生的事情。唯独当下、唯一的今天，没有好好过。 其实，焦虑很正常，不是个坏词，因为在乎，才焦虑。当父母的，怎么可能不焦虑呢？只是我们要学着消化自己的焦虑，尽量别把焦虑传递给孩子。我们的焦虑，对孩子没什么用，也没什么帮助。 跟别的家长聊天</description>
+    </item>
     <item>
       <title>这个冬天真难熬</title>
       <link>https://mp.weixin.qq.com/s?__biz=MzE5ODk2NjUwOA==&amp;mid=2247499261&amp;idx=1&amp;sn=9aad51a8c3922488554a7cc5a5c0b0a0</link>
@@ -2398,14 +2406,6 @@
       <pubDate>Fri, 20 Nov 2026 13:59:00 +0800</pubDate>
       <category>腾讯WorkBuddy</category>
       <description>当 WorkBuddy 走进校园：让校园里的真实需求，成为 AI 创作起点 大学四年，总有些事会错过：花开正好，却总在花谢之后才发觉；讲座和招新活动，看到通知时已经散场；期末想找的真题，翻到半夜也没找到。 一朵花开、一场活动、一次期末复习——这些最普通的校园日常，WorkBuddy 能帮我们做得更好吗？ 在深圳大学，5 个学生小组，用不到一周的时间，给出了各自的答案。 十一月的深大校园，风里已经有秋天的味道。 在深圳大学计算机与软件学院的教室里，一群学生围在电脑前。他们拿到的是同一道题目：用 WorkBuddy，做一个能解决校园实际问题的轻量创业产品。 </description>
-    </item>
-    <item>
-      <title>2026·10月证券类APP抽样复盘</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzI2MDU5NTgzMw==&amp;mid=2247497625&amp;idx=1&amp;sn=e338810468e0c4c2313821bc4d201aa8</link>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzI2MDU5NTgzMw==&amp;mid=2247497625&amp;idx=1&amp;sn=e338810468e0c4c2313821bc4d201aa8</guid>
-      <pubDate>Fri, 20 Nov 2026 10:00:00 +0800</pubDate>
-      <category>艾推运营观察</category>
-      <description>2026·10月证券类APP抽样复盘 为积极响应国家政策号召，当前券商行业内正加速推进整合，做大做强券商；基于此背景，艾推依据可查询到的公开数据，以券商净资产为指标进行排名，并计划每年更新一次排名结果 若文中排名顺序引发任何券商的异议，诚挚欢迎相关券商携详实数据与我们联系，以便及时纠错、完善排名 艾推运营部发布2026年10月证券类APP基础数据统计，分别从主流市场覆盖率、品牌词搜索指数、品牌词完善率、关键词覆盖总数、TOP总数、评论总数、评论平均分等方面进行全面统计，通过这些维度，方便大家直观对比证券类APP之间的基础数据情况，为后续优化提供数据支撑 </description>
     </item>
   </channel>
 </rss>
