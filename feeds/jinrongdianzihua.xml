@@ -6,7 +6,23 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/jinrongdianzihua.xml" rel="self" type="application/rss+xml"/>
     <description>金融电子化 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:14:00 +0800</lastBuildDate>
+    <item>
+      <title>理财公司与代销银行数据交互的痛点与创新路径——基于2025监管新规与隐私计算技术的应用</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604970&amp;idx=2&amp;sn=08239cbca99cf220e178c27429d5d698</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604970&amp;idx=2&amp;sn=08239cbca99cf220e178c27429d5d698</guid>
+      <pubDate>Sun, 27 Dec 2026 18:14:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>理财公司与代销银行数据交互的痛点与创新路径——基于2025监管新规与隐私计算技术的应用 文/建信金融科技有限责任公司 林朝彬 随着资管新规过渡期正式落幕，理财公司成为市场主力，代销渠道连接1.43亿投资者。2025年，金融监管总局发布代销、适当性管理、信披三大新规，构建全链条监管框架，对理财公司与代销银行的跨机构协同提出更高要求。当前，多数机构的数据交互仍依赖批量文件传输和定制化接口，模式粗放，既难满足新规精细化管控，也难以适配净值化时代客户全生命周期服务，且存在数据泄露与合规风险。因此，深入剖析数据交互瓶颈，探索兼顾监管导向、技术趋势与业务需求的创新路</description>
+    </item>
+    <item>
+      <title>数智筑基 智审行远——中信银行“审智瞳”智能审计平台建设与实践</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604970&amp;idx=1&amp;sn=aaf9abd384e5b85a196b4c33ac7eda23</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604970&amp;idx=1&amp;sn=aaf9abd384e5b85a196b4c33ac7eda23</guid>
+      <pubDate>Sun, 27 Dec 2026 18:14:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>数智筑基 智审行远——中信银行“审智瞳”智能审计平台建设与实践 文/中信银行软件开发中心总经理 迟鲲 中信银行软件开发中心 高蕊 党的二十大将科技强国战略提升至核心地位，“十五五”规划纲要明确提出“深入推进数字中国建设，全方位推进数智技术赋能”。2025年中央审计工作会议强调，要加快推进审计信息化建设，深化大数据、人工智能等技术在审计领域的应用，以科技赋能提升审计监督质效。审计署指出，审计工作亟需以数智化手段重塑履职生态、提升监督效能，在“科技强审”道路上勇毅前行，为服务中国式现代化建设贡献审计力量。为落实党和国家建设金融强国战略部署，积极响应人工智能赋</description>
+    </item>
     <item>
       <title>小票根撬动大消费 文旅专题场景激活假日消费新动能</title>
       <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604968&amp;idx=2&amp;sn=82d470b3fccb0a161c17870da0304b9f</link>
