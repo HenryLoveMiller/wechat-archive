@@ -3,7 +3,7 @@
 个人阅读用的公众号文章 Markdown 存档，自动从本地 Obsidian 同步。
 只收文章正文（Markdown），不含图片、脚本和个人分析笔记。
 
-共 **2638** 篇，覆盖 **20** 个公众号。
+共 **2644** 篇，覆盖 **21** 个公众号。
 
 ## RSS 订阅
 
@@ -18,7 +18,7 @@
 | 厚海原版英语 | 329 | 2026-12-24 | [feed](feeds/houhai.xml) |
 | 白鲸出海 | 255 | 2026-12-28 | [feed](feeds/baijing.xml) |
 | 哥飞 | 81 | 2026-12-26 | [feed](feeds/gefei.xml) |
-| 王延明 | 72 | 2026-12-28 | [feed](feeds/acct-1e7a5439.xml) |
+| 王延明 | 73 | 2026-12-29 | [feed](feeds/acct-1e7a5439.xml) |
 | 腾讯WorkBuddy | 56 | 2026-12-28 | [feed](feeds/workbuddy.xml) |
 | 金融电子化 | 45 | 2026-12-28 | [feed](feeds/jinrongdianzihua.xml) |
 | 跟FT学英语 | 43 | 2026-12-28 | [feed](feeds/acct-e7bddbaf.xml) |
@@ -31,6 +31,7 @@
 | 宽睿科技 | 7 | 2026-12-25 | [feed](feeds/kuanrui.xml) |
 | 艾推运营观察 | 7 | 2026-12-10 | [feed](feeds/aitui.xml) |
 | 卡方科技 | 5 | 2026-12-05 | [feed](feeds/kafang.xml) |
+| 沿岸 | 5 | 2026-12-29 | [feed](feeds/acct-6387e36d.xml) |
 | 见微数据 | 5 | 2026-02-05 | [feed](feeds/jianwei.xml) |
 | 黄小木 | 1 | 2026-11-10 | [feed](feeds/huangxiaomu.xml) |
 
