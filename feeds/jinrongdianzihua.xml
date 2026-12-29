@@ -6,7 +6,23 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/jinrongdianzihua.xml" rel="self" type="application/rss+xml"/>
     <description>金融电子化 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:30:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:21:00 +0800</lastBuildDate>
+    <item>
+      <title>华为助力江西银行新核心系统工程成功投产——全国首个省级城商行GaussDB+Dorado容灾架构在核心系统成功落地</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655605023&amp;idx=1&amp;sn=d43461efab38478de782a429a6649746</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655605023&amp;idx=1&amp;sn=d43461efab38478de782a429a6649746</guid>
+      <pubDate>Tue, 29 Dec 2026 14:21:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>华为助力江西银行新核心系统工程成功投产——全国首个省级城商行GaussDB+Dorado容灾架构在核心系统成功落地 文/华为技术有限公司 赵金贵 罗晓明 2026年11月，江西银行股份有限公司（以下简称江西银行）新核心系统工程成功投产。项目作为全行数字化转型的关键举措，基于鲲鹏服务器、GaussDB集中式数据库存算分离架构及OceanStor Dorado全闪存储建设，采用两地三中心容灾方案，完成核心业务系统切换并平稳对外营业。为最大限度压缩投产期间系统停机时间，本次工作仅申请9小时停机窗口，一次性实现核心成功投产上线。投产后，新核心全流程混合交易TPS</description>
+    </item>
+    <item>
+      <title>加强个人信息保护 护航金融数智化转型</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655605023&amp;idx=2&amp;sn=0c9999bc0dbdbdaa391d3c0efbb520ac</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655605023&amp;idx=2&amp;sn=0c9999bc0dbdbdaa391d3c0efbb520ac</guid>
+      <pubDate>Tue, 29 Dec 2026 14:21:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>加强个人信息保护 护航金融数智化转型 文/国家金融科技风险监控中心董事长 邹世斌 当前，金融业正加速迈向数智化转型的新阶段。金融移动客户端应用软件（App）及应用软件开发工具包（SDK）作为承载用户信息采集、交互处理、业务流转的核心载体，是金融服务触达广大消费者的主要渠道，也是金融业个人信息保护工作的重点领域。国家历来高度重视个人信息保护，系统推进法治建设、监管治理、社会共治、宣传教育与国际合作等各项工作，切实维护人民群众网络空间合法权益。鉴此，全面强化金融 App 的合规管控，夯实个人信息保护的安全防线，已成为金融数智化转型背景下维护金融消费者权益、推</description>
+    </item>
     <item>
       <title>数智化破局 大普惠协同：普惠金融高质量发展的浦发路径</title>
       <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655604983&amp;idx=1&amp;sn=506867e6f36c89c01d60815aac94ca31</link>
