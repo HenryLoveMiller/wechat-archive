@@ -3,7 +3,7 @@
 个人阅读用的公众号文章 Markdown 存档，自动从本地 Obsidian 同步。
 只收文章正文（Markdown），不含图片、脚本和个人分析笔记。
 
-共 **2664** 篇，覆盖 **21** 个公众号。
+共 **2665** 篇，覆盖 **21** 个公众号。
 
 ## RSS 订阅
 
@@ -25,7 +25,7 @@
 | 思的教育 | 33 | 2026-11-28 | [feed](feeds/sijiaoyu.xml) |
 | 小智大海玩AI | 23 | 2026-11-16 | [feed](feeds/xiaozhi.xml) |
 | 王剑的角度 | 15 | 2026-12-29 | [feed](feeds/wangjian.xml) |
-| 一颗财丸 | 11 | 2026-12-27 | [feed](feeds/yikecaiwan.xml) |
+| 一颗财丸 | 12 | 2026-12-27 | [feed](feeds/yikecaiwan.xml) |
 | Beta财富管理 | 9 | 2026-12-22 | [feed](feeds/beta.xml) |
 | 沿岸 | 9 | 2026-12-29 | [feed](feeds/acct-6387e36d.xml) |
 | 蓝海豚教育Blue Dolphin | 9 | 2026-12-24 | [feed](feeds/bluedolphin.xml) |
