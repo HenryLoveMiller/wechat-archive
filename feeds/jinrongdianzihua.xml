@@ -6,7 +6,23 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/jinrongdianzihua.xml" rel="self" type="application/rss+xml"/>
     <description>金融电子化 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:21:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:03:00 +0800</lastBuildDate>
+    <item>
+      <title>银行系统安防技术发展应用前瞻</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655605070&amp;idx=1&amp;sn=050fb3fcfab51b84a04e2ac7d09d3d3d</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655605070&amp;idx=1&amp;sn=050fb3fcfab51b84a04e2ac7d09d3d3d</guid>
+      <pubDate>Wed, 30 Dec 2026 12:03:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>银行系统安防技术发展应用前瞻 文/中信银行行政管理部（安全保卫部）总经理 孙鹏 随着数字化转型纵深推进，银行业安防形势日趋复杂，安全威胁日趋多样化、隐蔽化，传统被动录像、事后追溯、人工值守的安防模式难以有效应对新时代风险挑战。当前，人工智能、物联网、大模型等技术加速突破，为银行安防从“看见”向“看懂”“看透”演进提供了技术底座。在此背景下，系统梳理安防新技术在银行系统的应用趋势与实践路径，具有重要现实意义。本文立足银行业安防新技术发展现状，从战略趋势、应用场景、实施对策三个维度展开论述，旨在为银行业安防体系数智化转型提供参考。 中信银行 行政管理部（安全</description>
+    </item>
+    <item>
+      <title>商业银行数字化能力体系建设和能力评估研究</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655605070&amp;idx=2&amp;sn=3391af03360771e3b27f748e96ddfb05</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655605070&amp;idx=2&amp;sn=3391af03360771e3b27f748e96ddfb05</guid>
+      <pubDate>Wed, 30 Dec 2026 12:03:00 +0800</pubDate>
+      <category>金融电子化</category>
+      <description>商业银行数字化能力体系建设和能力评估研究 文 / 中国光大银行数字化能力体系研究课题组 近年来，各大商业银行正积极运用金融科技手段，赋能金融数字化、智能化转型，推动全行业数字金融发展。本课题组对商业银行数字化能力体系建设与能力评估进行研究探索，并将数字化能力体系建设拆分为敏捷前台体验、共享中台能力、稳固后台系统、夯实基础保障四个维度，结合光大银行业务实际，提供了数字化能力体系建设的方案与实践。同时结合监管要求及银行业务特点，给出数字化转型能力评价标准，为全行业数字化转型评价提供参考。 数字化能力体系建设与评估的背景与挑战 在商业银行数字化转型过程中，建立</description>
+    </item>
     <item>
       <title>华为助力江西银行新核心系统工程成功投产——全国首个省级城商行GaussDB+Dorado容灾架构在核心系统成功落地</title>
       <link>https://mp.weixin.qq.com/s?__biz=MjM5MzA3MzAzOQ==&amp;mid=2655605023&amp;idx=1&amp;sn=d43461efab38478de782a429a6649746</link>
