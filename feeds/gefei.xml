@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feeds/gefei.xml" rel="self" type="application/rss+xml"/>
     <description>哥飞 公众号文章存档，最新 100 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:43:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:03:00 +0800</lastBuildDate>
+    <item>
+      <title>哥飞和哥飞的朋友们社群的 2026 简单总结</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&amp;mid=2650095846&amp;idx=1&amp;sn=c24ad7db092d20b9fade4631ac2e1513</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&amp;mid=2650095846&amp;idx=1&amp;sn=c24ad7db092d20b9fade4631ac2e1513</guid>
+      <pubDate>Sat, 02 Jan 2027 00:03:00 +0800</pubDate>
+      <category>哥飞</category>
+      <description>哥飞和哥飞的朋友们社群的 2026 简单总结 大家好，我是哥飞。 我让 Claude 帮我统计的我的 2026，分享给大家。 2026 年，我全年 365 天都活跃在社群里，去重后我总共在所有群里发了 22763 条消息，约 98 万字。 而 2025 年这个数字是 21296条，84 万字。 最忙的是 11 月，发了 4117 条，最忙的一条是 11 月 19 日，发了 243 条。 有 192 天过了零点还在群里说话，最晚的一次是凌晨快 3 点钟。 在此之前，我都是安排同事们上站的，后来我发现，我还是要亲自参与一下，于是从下半年来始，合并的 PR 越</description>
+    </item>
     <item>
       <title>告别 2026：别等，去做，2027 我们大干一场</title>
       <link>https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&amp;mid=2650095828&amp;idx=1&amp;sn=050483f65f3ee180d7b0ad011acdd2b4</link>
