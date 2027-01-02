@@ -3,7 +3,7 @@
 个人阅读用的公众号文章 Markdown 存档，自动从本地 Obsidian 同步。
 只收文章正文（Markdown），不含图片、脚本和个人分析笔记。
 
-共 **2701** 篇，覆盖 **21** 个公众号。
+共 **2702** 篇，覆盖 **21** 个公众号。
 
 ## RSS 订阅
 
@@ -18,7 +18,7 @@
 | 厚海原版英语 | 330 | 2026-12-24 | [feed](feeds/houhai.xml) |
 | 白鲸出海 | 267 | 2026-12-31 | [feed](feeds/baijing.xml) |
 | 哥飞 | 85 | 2027-01-02 | [feed](feeds/gefei.xml) |
-| 王延明 | 75 | 2027-01-01 | [feed](feeds/acct-1e7a5439.xml) |
+| 王延明 | 76 | 2027-01-02 | [feed](feeds/acct-1e7a5439.xml) |
 | 腾讯WorkBuddy | 62 | 2026-12-31 | [feed](feeds/workbuddy.xml) |
 | 跟FT学英语 | 49 | 2026-12-31 | [feed](feeds/acct-e7bddbaf.xml) |
 | 金融电子化 | 49 | 2026-12-30 | [feed](feeds/jinrongdianzihua.xml) |

@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/HenryLoveMiller/wechat-archive/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>从本地 Obsidian 同步的公众号文章存档，最新 300 篇。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:03:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:32:00 +0800</lastBuildDate>
+    <item>
+      <title>听歌</title>
+      <link>https://mp.weixin.qq.com/s?__biz=MzAxMTY3ODQxNg==&amp;mid=2651601762&amp;idx=1&amp;sn=88de07047db3ce7a95f33ffc6a3c74a7</link>
+      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzAxMTY3ODQxNg==&amp;mid=2651601762&amp;idx=1&amp;sn=88de07047db3ce7a95f33ffc6a3c74a7</guid>
+      <pubDate>Sat, 02 Jan 2027 08:32:00 +0800</pubDate>
+      <category>王延明</category>
+      <description>听歌 回家路上， 过了府右街， 女儿让我放了两遍《光辉岁月》。 这是我初中时候听的歌。 那几年，迷上了摇滚。 尤其喜欢唐朝乐队。 每一首，都会唱。 觉得专辑封面那几个长头发哥们儿很酷。 也盼望着有一天我能留披肩发。 我爸妈倒从来不管我听什么。 晚自习结束回到家， 一边做作业，一边听国际广播电台的Joy FM。 喝着我哥拿回来的速溶咖啡， 兴奋+开心，夜里睡不着觉。 在同学家里， 第一次听到了《无地自容》。 也是在他一楼的卧室里， 第一次听到了Michael Jackson。 懵懵懂懂，就是觉得真躁。 后来听张楚、窦唯。 高中入学军训， 在东高村的部队里。</description>
+    </item>
     <item>
       <title>哥飞和哥飞的朋友们社群的 2026 简单总结</title>
       <link>https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&amp;mid=2650095846&amp;idx=1&amp;sn=c24ad7db092d20b9fade4631ac2e1513</link>
@@ -2398,14 +2406,6 @@
       <pubDate>Sat, 05 Dec 2026 10:30:00 +0800</pubDate>
       <category>金融电子化</category>
       <description>《金融智算中心算力基础设施建设白皮书》提出“五大能力建设” 12月2日，由北京国家金融标准化研究院（以下简称“金标院”）联合金融机构、科技企业共同编制的《金融智算中心算力基础设施建设白皮书》在2026金融科技大会正式发布，旨在立行业之尺，绘落地之图，推动金融智算走向可持续公共服务。 白皮书里介绍了“金融智算中心”的概念，它不是传统数据中心的简单升级，而是以支撑金融业人工智能规模化应用为目标，统筹通算与智算资源，围绕“算力—模型—Token—业务价值”全链路进行的系统性重构。白皮书提出了以Token为中心的算力基础设施总体架构，为行业提供了清晰的建设蓝图，</description>
-    </item>
-    <item>
-      <title>昆仑万维新兵「TopShort」入局，一周3.4万创意、重押AI剧、41国上线</title>
-      <link>https://mp.weixin.qq.com/s?__biz=MzYzNTkyMTI2Ng==&amp;mid=2247579300&amp;idx=3&amp;sn=3109cc12b11290129c3f773e13b947a9</link>
-      <guid isPermaLink="true">https://mp.weixin.qq.com/s?__biz=MzYzNTkyMTI2Ng==&amp;mid=2247579300&amp;idx=3&amp;sn=3109cc12b11290129c3f773e13b947a9</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
-      <category>白鲸出海</category>
-      <description>昆仑万维新兵「TopShort」入局，一周3.4万创意、重押AI剧、41国上线 昆仑万维在 11 月上架的新短剧应用 TopShort（不是嘉书科技的 TopShort），18 天总创意数 5.1 万，近 7 天在投广告 3.4 万，来势凶猛。这是昆仑万维的第二款 IAAP 混合变现短剧 App，标签很清楚：AI 剧配多语种配音，一套内容铺向全球市场。</description>
     </item>
   </channel>
 </rss>
